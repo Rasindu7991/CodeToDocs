@@ -1,0 +1,20 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+.vite/
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+
+# Windows
+Thumbs.db
+ehthumbs.db

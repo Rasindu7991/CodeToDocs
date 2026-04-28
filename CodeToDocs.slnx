@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CodeToDocs.Application/CodeToDocs.Application.csproj" />
+    <Project Path="src/CodeToDocs.Domain/CodeToDocs.Domain.csproj" />
+    <Project Path="src/CodeToDocs.Infrastructure/CodeToDocs.Infrastructure.csproj" />
+    <Project Path="src/CodeToDocs.Api/CodeToDocs.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CodeToDocs.Tests.Unit/CodeToDocs.Tests.Unit.csproj" />
+  </Folder>
+</Solution>
