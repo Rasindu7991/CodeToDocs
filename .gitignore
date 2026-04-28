@@ -1,11 +1,27 @@
+# ============================================================
+# SECRETS & LOCAL CONFIG — never commit these
+# ============================================================
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+!appsettings.*.example.json
+secrets.json
+*.secrets.json
+.env
+.env.*
+!.env.example
+
+# ============================================================
 # Node
+# ============================================================
 node_modules/
 dist/
 build/
-.env
 .vite/
 
+# ============================================================
 # .NET / C#
+# ============================================================
 bin/
 obj/
 *.user
@@ -13,7 +29,13 @@ obj/
 .vs/
 *.userosscache
 *.sln.docstates
-appsettings.Development.json
+
+# ============================================================
+# Windows
+# ============================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
 # Windows
 Thumbs.db

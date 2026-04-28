@@ -1,0 +1,25 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AzureOpenAI": {
+    "Endpoint": "https://<your-resource-name>.services.ai.azure.com/",
+    "ApiKey": "<your-azure-openai-api-key>",
+    "DeploymentName": "gpt-4o"
+  },
+  "GitHub": {
+    "AppId": "<your-github-app-id>",
+    "PrivateKey": "-----BEGIN RSA PRIVATE KEY-----\n<your-rsa-private-key>\n-----END RSA PRIVATE KEY-----",
+    "WebhookSecret": "<your-webhook-secret>",
+    "AccessToken": "<your-github-personal-access-token>"
+  },
+  "Stripe": {
+    "ApiKey": "sk_test_<your-stripe-test-key>",
+    "WebhookSecret": "whsec_<your-stripe-webhook-secret>",
+    "SuccessUrl": "http://localhost:5173/success",
+    "CancelUrl": "http://localhost:5173/cancel"
+  }
+}
